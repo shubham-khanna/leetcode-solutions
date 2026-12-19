@@ -1,0 +1,14 @@
+# 217. Contains Duplicate
+
+[View on LeetCode](https://leetcode.com/problems/contains-duplicate/)
+
+- **Difficulty:** Easy
+- **Topics:** Array, Hash Table, Sorting
+
+## My solutions
+
+| Language | Runtime | Memory | Solved | File |
+|---|---|---|---|---|
+| C++ | 94 ms (beats 22.54%) | 113.5 MB (beats 19.9%) | 2026-08-09 | [contains-duplicate.cpp](contains-duplicate.cpp) |
+
+Pushed with [Prepton by PrepAce](https://prepace.in/learn).
