@@ -10,5 +10,6 @@
 | Language | Runtime | Memory | Solved | File |
 |---|---|---|---|---|
 | C++ | 2 ms (beats 14.63%) | 8.3 MB (beats 100%) | 2022-05-16 | [evaluate-division.cpp](evaluate-division.cpp) |
+| Java | 1 ms (beats 98.26%) | 42.5 MB (beats 100%) | 2022-04-30 | [evaluate-division.java](evaluate-division.java) |
 
 Pushed with [Prepton by PrepAce](https://prepace.in/learn).
